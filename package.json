@@ -1,0 +1,14 @@
+{
+  "name": "matter",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@matter/main": "0.14",
+    "@project-chip/matter.js": "0.14"
+  }
+}
